@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flor de Vidro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <header>
+    <h1>Flor de Vidro</h1>
+    <p class="subtitle">Ela floresceu no meu peito — e quando partiu, levou um pedaço do meu sol.</p>
+  </header>
+
+  <section>
+    <h2>A Flor</h2>
+    <p>Era um brilho suave, um perfume que me encantou antes mesmo que eu pudesse entender o porquê. Ela sorria, e tudo em mim se curvava para esse sol.</p>
+    <p>Mas o amor, às vezes, é uma promessa feita em silêncio — e quebrada sem som.</p>
+  </section>
+
+  <section>
+    <h2>O Jardim</h2>
+    <p>No início, tudo era cor, tudo era vida. O vento trazia risos, e as noites pareciam curtas demais para tanto sonho.</p>
+    <p>Eu a vi florescer, e nela me perdi. Esqueci que até o jardim mais belo abriga espinhos.</p>
+  </section>
+
+  <section class="espinhos">
+    <h2>Os Espinhos</h2>
+    <p>O amor que deveria me regar, me fez murchar.</p>
+    <p>Fui tratado como um vaso — bonito enquanto servia, esquecido quando quebrei.</p>
+  </section>
+
+  <section class="renascimento">
+    <h2>Renascimento</h2>
+    <p>Hoje, as pétalas que caíram se tornaram solo fértil.</p>
+    <p>Florescer dói, mas é o único jeito de continuar vivo.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Flor de Vidro — um jardim de memórias e renascimento 🌸</p>
+  </footer>
+
+  <script>
+    // Criar pétalas flutuando
+    const numPetals = 30;
+    for (let i = 0; i < numPetals; i++) {
+      const petal = document.createElement('div');
+      petal.classList.add('petal');
+      petal.style.left = Math.random() * 100 + 'vw';
+      petal.style.width = Math.random() * 12 + 6 + 'px';
+      petal.style.height = petal.style.width;
+      petal.style.animationDuration = 6 + Math.random() * 6 + 's';
+      petal.style.animationDelay = Math.random() * 6 + 's';
+      document.body.appendChild(petal);
+    }
+  </script>
+</body>
+</html>

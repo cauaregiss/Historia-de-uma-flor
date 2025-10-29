@@ -1,0 +1,165 @@
+/* ---------- Fontes e Reset ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(-45deg, #ffdde1, #ee9ca7, #fad0c4, #fbc2eb);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  color: #2c1e1e;
+  overflow-x: hidden;
+}
+
+/* ---------- Animação do fundo ---------- */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ---------- Cabeçalho ---------- */
+header {
+  text-align: center;
+  padding: 8em 2em 4em;
+  color: #fff;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 2px;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 5em;
+  color: #fff;
+  letter-spacing: 1px;
+  margin-bottom: 0.3em;
+}
+
+.subtitle {
+  font-style: italic;
+  font-size: 1.2em;
+  color: #ffe6ef;
+  opacity: 0.9;
+}
+
+/* ---------- Seções ---------- */
+section {
+  max-width: 850px;
+  margin: 4em auto;
+  padding: 3em 2em;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  color: #fff;
+  animation: fadeIn 1.5s ease forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 45px rgba(0, 0, 0, 0.25);
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2.3em;
+  margin-bottom: 1em;
+  font-weight: 600;
+  color: #ffe5f0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+section p {
+  font-size: 1.2em;
+  line-height: 1.9em;
+  text-align: center;
+  margin-bottom: 1.2em;
+  color: #fff;
+  opacity: 0.95;
+}
+
+/* ---------- Seção Espinhos ---------- */
+section.espinhos {
+  background: rgba(20, 0, 20, 0.6);
+  border: 1px solid rgba(255, 192, 203, 0.4);
+  box-shadow: 0 0 30px rgba(255, 105, 180, 0.3);
+}
+
+section.espinhos h2 {
+  color: #ff7fa5;
+}
+
+/* ---------- Seção Renascimento ---------- */
+section.renascimento {
+  background: linear-gradient(to bottom right, rgba(255, 255, 255, 0.3), rgba(255, 200, 210, 0.4));
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+section.renascimento h2 {
+  color: #fff8fa;
+}
+
+/* ---------- Rodapé ---------- */
+footer {
+  text-align: center;
+  padding: 3em 2em;
+  color: #fff;
+  font-size: 0.95em;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- Pétalas Caindo ---------- */
+.petal {
+  position: fixed;
+  top: -10px;
+  background: radial-gradient(circle at 30% 30%, #ffb6c1, #e91e63);
+  border-radius: 50%;
+  animation: fall 10s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.85;
+  filter: blur(0.3px);
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* ---------- Animação FadeIn ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
